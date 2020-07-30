@@ -94,3 +94,48 @@ pg.quit()
 ```
 
 # Creating a Basic UI Component
+
+Now that you have the window and genix_main setup, you can create your first UI component.  This will be a simple square that is constrained to the center of the screen.  
+Four constraints are added to this component: `RelativeWidth` `HeightRatio` `CenterX` and `CenterY`
+
+* `box = genix.UIComponent()` A UI component is the most basic UI thing that can be created.  The more advanced UI components derive from this simple component.
+* `box.add_constraint(genix.RelativeWidth(0.1))` This adds the RelativeWidth constraint to the box.  This will make the box's width 10% of the display size.  
+* `box.add_constraint(genix.HeightRatio())` This will make the height of the component equal to its width.
+* `box.add_constraint(genix.CenterX())` This will center the component along the X
+* `box.add_constraint(genix.CenterY())` This will center the component along the Y
+
+```python
+import pygame as pg
+import genix
+
+pg.init()
+
+win = genix.UIWindow()
+genix_main = genix.UIMain(win)
+
+clock = pg.time.Clock()
+
+box = genix.UIComponent()
+box.add_constraint(genix.RelativeWidth(0.1))
+box.add_constraint(genix.HeightRatio())
+box.add_constraint(genix.CenterX())
+box.add_constraint(genix.CenterY())
+
+run = True
+while run:
+    for event in pg.event.get():
+        if event.type == pg.QUIT:
+            run = False
+
+        genix_main.do_events(event)
+
+    clock.tick(60)
+
+    win.screen.fill((0, 150, 0))
+
+    genix_main.main()
+
+    pg.display.update()
+
+pg.quit()
+```
