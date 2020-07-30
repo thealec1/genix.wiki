@@ -1,6 +1,6 @@
 # Basic Pygame Program
 
-To start creating a UI with Genix you need to have a basic Pygame Program setup:
+To start creating a UI with Genix you need to have a basic Pygame Program setup.
 
 ```python
 import pygame as pg
@@ -16,8 +16,6 @@ while run:
             run = False
 
     clock.tick(60)
-
-    pg.display.update()
 
 pg.quit()
 ```
@@ -95,4 +93,4 @@ while run:
 pg.quit()
 ```
 
-
+# Creating a Basic UI Component
