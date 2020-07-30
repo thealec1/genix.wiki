@@ -11,7 +11,7 @@ clock = pg.time.Clock
 
 run = True
 while run:
-    for event in pygame.event.get():
+    for event in pg.event.get():
         if event.type == pg.QUIT:
             run = False
 
@@ -42,7 +42,7 @@ clock = pg.time.Clock
 
 run = True
 while run:
-    for event in pygame.event.get():
+    for event in pg.event.get():
         if event.type == pg.QUIT:
             run = False
 
@@ -78,7 +78,7 @@ clock = pg.time.Clock
 
 run = True
 while run:
-    for event in pygame.event.get():
+    for event in pg.event.get():
         if event.type == pg.QUIT:
             run = False
 
