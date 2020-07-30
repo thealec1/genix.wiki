@@ -26,7 +26,8 @@ pg.quit()
 
 Genix provides support for its own window.  It has more features than a default Pygame Window such as fullscreen binding and maximizing the window.
 
-* By default, `win` will be a resizable display that is the size of the display screen, and is maximized.  If you want the display to be a fixed size, then simply add those in as arguments when creating the window.  For example: `genix.UIWindow(800,600)`
+* By default, `win` will be a resizable display that is the size of the display screen, and is maximized.  
+* If you want the display to be a fixed size, then simply add those in as arguments when creating the window.  For example: `win = genix.UIWindow(800,600)`
 * `win.screen` is the actual pygame window surface.  
 
 ```python
