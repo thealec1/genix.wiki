@@ -7,7 +7,7 @@ import pygame as pg
 
 pg.init()
 
-clock = pg.time.Clock
+clock = pg.time.Clock()
 
 run = True
 while run:
@@ -38,7 +38,7 @@ pg.init()
 
 win = genix.UIWindow()
 
-clock = pg.time.Clock
+clock = pg.time.Clock()
 
 run = True
 while run:
@@ -74,7 +74,7 @@ pg.init()
 win = genix.UIWindow()
 genix_main = genix.UIMain(win)
 
-clock = pg.time.Clock
+clock = pg.time.Clock()
 
 run = True
 while run:
@@ -85,6 +85,8 @@ while run:
         genix_main.do_events(event)
 
     clock.tick(60)
+
+    win.screen.fill((0, 150, 0))
 
     genix_main.main()
 
