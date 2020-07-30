@@ -24,7 +24,8 @@ pg.quit()
 
 # Creating a Genix Window
 
-* Genix provides support for its own window.  It has more features than a default Pygame Window such as fullscreen binding and maximizing the window.
+Genix provides support for its own window.  It has more features than a default Pygame Window such as fullscreen binding and maximizing the window.
+
 * By default, `win` will be a resizable display that is the size of the display screen, and is maximized.
 * `win.screen` is the actual pygame window surface.  
 
@@ -46,6 +47,8 @@ while run:
 
     clock.tick(60)
 
+    win.screen.fill((0, 150, 0))
+
     pg.display.update()
 
 pg.quit()
@@ -56,8 +59,11 @@ pg.quit()
 To do anything in Genix you need to create an instance of `UIMain`. This will handle all of the events and updates for each UI component.  
 
 * `UIMain` Takes in a window instance.
-* `genix_main.do_events(event)` Requires a pygame event for an argument, and handles user input on UI components, as well as keeping track of things like the display changing size. 
-* `genix_main.update()` Will draw the UI components to the screen
+* `genix_main.do_events(event)` Requires a pygame event for an argument, and handles user input for the UI components, as well as keeping track of things like the display changing size. 
+* `genix_main.main()` Will draw the UI components to the screen.  It also handles more user input stuff like keeping track of mouse hovers and changing the location and size of the UI Components when the display changes size.
+
+*Once this is done, try pressing `F11` (or `Fn+F11` on Mac) to toggle the window to fullscreen!*
+
 ```python
 import pygame as pg
 import genix
@@ -65,6 +71,7 @@ import genix
 pg.init()
 
 win = genix.UIWindow()
+genix_main = genix.UIMain(win)
 
 clock = pg.time.Clock
 
@@ -74,7 +81,11 @@ while run:
         if event.type == pg.QUIT:
             run = False
 
+        genix_main.do_events(event)
+
     clock.tick(60)
+
+    genix_main.main()
 
     pg.display.update()
 
