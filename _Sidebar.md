@@ -3,3 +3,4 @@
 [**UI Component Documentation**](https://github.com/thealec1/genix/wiki/04.-UI-Component-Documentation)
 
 [**Constraints and Layout Documentation**](https://github.com/thealec1/genix/wiki/05.-Constraints-and-Layout-Documentation)
+[**UI Text Documentation**](https://github.com/thealec1/genix/wiki/06.--UI-Text-Documentation)
