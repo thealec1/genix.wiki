@@ -9,3 +9,5 @@
 [**UI Container Documentation**](https://github.com/thealec1/genix/wiki/07.-UI-Container-Documentation)
 
 [**UI Grid Documentation**](https://github.com/thealec1/genix/wiki/08.-UI-Grid-Documention)
+
+[**Genix Events Documentation**](https://github.com/thealec1/genix/wiki/09.-Genix-Events-Documentation)
