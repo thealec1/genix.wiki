@@ -1,0 +1,45 @@
+# Colour Usage
+Genix comes with many default colours for you to use.  
+
+Simply use `your_component.set_colour(genix.colours.RED)` to set a colour to a genix colour.  
+
+# Colours
+
+```
+WHITE
+BLACK
+
+GREY
+DARK_GREY
+
+RED
+BRIGHT_RED
+DARK_RED
+BLOOD_RED
+
+YELLOW
+BRIGHT_YELLOW
+DARK_YELLOW
+
+BLUE
+BRIGHT_BLUE
+DARK_BLUE
+SKY_BLUE
+
+GREEN
+BRIGHT_GREEN
+DARK_GREEN
+FOREST_GREEN
+EMERALD_GREEN
+
+ORANGE
+DARK_ORANGE
+DARKER_ROANGE
+
+PURPLE
+BRIGHT_PURPLE
+DARK_PURPLE
+
+BROWN
+LIGHT_BROWN
+```
